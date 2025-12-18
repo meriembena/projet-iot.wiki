@@ -1,72 +1,84 @@
-# Prérequis
+# 🧩 Composants nécessaires
 
-Avant de commencer ce projet, vous devez installer et comprendre plusieurs outils essentiels liés à l’IoT, au prototypage électronique et aux capteurs médicaux.  
-Cette page centralise les ressources nécessaires pour préparer votre environnement.
+Le système repose sur un ensemble de **composants électroniques** comprenant :
 
----
+- la carte microcontrôleur
+- les capteurs biométriques
+- ainsi que les éléments de prototypage indispensables
 
-## 1️⃣ Installation & outils logiciels
-
-### Environnement de développement
-- **Visual Studio Code**  
-  👉 Télécharger : https://code.visualstudio.com/download
-
-### Comprendre la communication MQTT
-- **Introduction au protocole MQTT**  
-  👉 https://nicolassinger.gitlab.io/revealjs/talks/IoT/MQTT/
-
-### Comprendre Node-RED
-- **Présentation et concepts de Node-RED**  
-  👉 https://nicolassinger.gitlab.io/revealjs/talks/IoT/nodered/
-
-### ⬇️ Installer Node-RED sur votre machine
-- **Guide officiel d’installation (Windows)**  
-  👉 https://nodered.org/docs/getting-started/windows
-
-### Créer un premier dashboard
-- **Tutoriel officiel : flow + dashboard**  
-  👉 https://nodered.org/docs/tutorials/first-flow
-
-### Exemple de code réutilisable
-- **Repository Node-RED de base**  
-  👉 https://github.com/AlCoISIS/TpMqttNodeRed
+Les références techniques sont indiquées afin de garantir la **reproductibilité du montage**, et chaque composant principal sera illustré par une **photo** pour faciliter son identification lors de l’assemblage.
 
 ---
 
-## 2️⃣ Matériel — Prototypage de base
+## 🔧 Composants principaux
 
-### Microcontrôleur
-- **Arduino Uno R4 WiFi**  
-  👉 https://cdn.sparkfun.com/assets/e/3/c/f/5/ABX00087-datasheet.pdf
+### Arduino Uno R4 WiFi — Microcontrôleur
+Base du système, assure :
+- l’acquisition des données
+- la communication via MQTT
+- le traitement embarqué
 
-### Connectique & support
-- Breadboard **830 points**  
-- Câbles Dupont **M-M**  
-- Câbles Dupont **M-F**
----
-
-## 3️⃣ Capteurs & modules — par ordre pédagogique
-
-### 1️⃣ MPU6050 — Gyroscope & accéléromètre
-- Pour apprendre I2C + mesure du mouvement  
-- Documentation à rechercher  
-  *(exemple : Adafruit / Sunfounder)*
-
-### 2️⃣ Capteur de stress — Grove GSR
-- Documentation officielle  
-  👉 https://wiki.seeedstudio.com/Grove-GSR_Sensor/
-
-### 3️⃣ SparkFun AD8232 — ECG
-- Tutoriel complet  
-  👉 https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide/all
-
-### 4️⃣ MAX30101 — Oxymètre (à valider)
-- Guide SparkFun  
-  👉 https://learn.sparkfun.com/tutorials/sparkfun-photodetector-max30101-hookup-guide/all
-
-### 5️⃣ Buzzer actif GT5220 — Alerte sonore (à valider)
-- Fiche technique  
-  👉 https://www.gotronic.fr/pj-1780.pdf
+📷 **[photo]**
 
 ---
 
+### ❤️ SparkFun AD8232 — Capteur ECG
+Permet :
+- la mesure du signal cardiaque
+- l’analyse du rythme
+
+📷 **[photo du module + électrodes]**
+
+> Les électrodes ECG sont fixées sur le corps et connectées au module AD8232.  
+> Elles permettent de capter le signal cardiaque en temps réel.
+
+---
+
+### 🌬️ MAX30101 — Oxymètre
+Utilisé pour mesurer :
+- la fréquence cardiaque
+- la saturation en oxygène (SpO₂)
+
+📷 **[photo]**
+
+---
+
+### 🌀 MPU6050 — Gyroscope & Accéléromètre
+Permet :
+- la détection de mouvements
+- la détection de chutes
+- l’analyse de l’orientation
+
+📷 **[photo]**
+
+---
+
+### 💧 Grove GSR Sensor — Capteur de stress
+Mesure :
+- la conductance de la peau
+- indicateur du stress physiologique
+
+📷 **[photo]**
+
+---
+
+### 🔊 Buzzer actif — Alerte sonore
+Rôle :
+- émission d’alertes en cas de situation critique
+  (chute, stress élevé…)
+
+📷 **[photo]**
+
+---
+
+## 🔩 Accessoires & prototypage
+
+Ces éléments permettent l’assemblage et les connexions du système :
+
+- **Breadboard**
+- **Câbles Dupont M-M et M-F**
+- **Électrodes ECG** (posées sur le corps et reliées au module SparkFun)
+
+📷 **[photo d’ensemble du montage]**
+
+---
