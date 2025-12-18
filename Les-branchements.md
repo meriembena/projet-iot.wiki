@@ -87,7 +87,7 @@ Avant toute manipulation :
 ---
 
 ## 🧾 Schéma explicatif de branchement
-<img width="1763" height="1027" alt="circuit" src="https://github.com/user-attachments/assets/feca18cd-0a58-49e0-a330-e8e4b785cb32" />
+<img width="881" height="513" alt="circuit" src="https://github.com/user-attachments/assets/feca18cd-0a58-49e0-a330-e8e4b785cb32" />
 
 
 > Ce schéma permettra d’identifier rapidement les connexions entre l’Arduino et les capteurs.
