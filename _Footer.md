@@ -1,5 +1,6 @@
 ## 4. Initialisation des capteurs
 Code correspondant :
+
 // MPU6050
 Wire.beginTransmission(MPU_addr);
 Wire.write(0x6B); Wire.write(0);
@@ -98,4 +99,5 @@ Publie les données toutes les 2 secondes.
 
 
 Affiche les informations et alertes dans le Serial Monitor pour le suivi.
+
 
