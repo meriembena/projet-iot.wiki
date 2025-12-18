@@ -34,3 +34,6 @@ Il met en évidence la capacité à :
 - détecter automatiquement des situations critiques  
   *(chute, stress élevé)*
 - **réagir en conséquence**
+<img width="900" height="300" alt="nodered" src="https://github.com/user-attachments/assets/7fa6eed0-9cf6-4b7f-a4ed-f4c833dc7c07" />
+<img width="900" height="300" alt="nodered2" src="https://github.com/user-attachments/assets/0c540f63-5f36-450f-8915-f1e493ad7c10" />
+<img width="400" height="300" alt="montage final" src="https://github.com/user-attachments/assets/f63aa5b1-8d45-4b03-8590-3f08ad5b7c2e" />
