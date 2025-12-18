@@ -10,7 +10,6 @@ Avant toute manipulation :
 
 - ✅ **TOUJOURS débrancher l’alimentation avant de câbler**
 - ✅ **Vérifier la polarité (VCC / GND) deux fois**
-- ✅ **Utiliser un multimètre pour tester les connexions**
 - ❌ **Ne JAMAIS brancher du 5V sur un pin 3.3V**
 - ⚠️ **Faire valider le montage par le professeur avant la première mise sous tension**
 
