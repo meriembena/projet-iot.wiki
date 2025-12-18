@@ -1,4 +1,3 @@
-# Explications sur le code:
 ## 1. Configuration WiFi et MQTT
 Code correspondant :
 const char* ssid = "Redmi";
