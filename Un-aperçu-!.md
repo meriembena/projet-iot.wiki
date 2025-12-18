@@ -10,7 +10,7 @@ Ce projet repose sur une architecture modulaire permettant de mesurer en continu
 - Émettre des alertes en temps réel
 - Transmettre les données via WiFi/MQTT vers une interface web
 
-<img width="1322" height="1132" alt="diagrammeDescriptif" src="https://github.com/user-attachments/assets/b1b042ae-4321-42cb-9ddd-4125cb6d532f" />
+<img width="120" height="120" alt="diagrammeDescriptif" src="https://github.com/user-attachments/assets/b1b042ae-4321-42cb-9ddd-4125cb6d532f" />
 
 ---
 
