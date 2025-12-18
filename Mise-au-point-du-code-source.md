@@ -1,4 +1,4 @@
-1. Configuration WiFi et MQTT
+#1. Configuration WiFi et MQTT
 Code correspondant :
 const char* ssid = "Redmi";
 const char* password = "Mmmm123@";
@@ -17,7 +17,7 @@ Définit le serveur MQTT et le port.
 Initialise les clients WiFi et MQTT pour la communication.
 
 
-2. Callback MQTT – Contrôle du buzzer
+#2. Callback MQTT – Contrôle du buzzer
 Code correspondant :
 void callback(char* topic, byte* payload, unsigned int length) {
   ...
@@ -33,7 +33,7 @@ Permet de recevoir les messages MQTT depuis Node-RED.
 Active ou désactive le buzzer selon la commande "ON" ou "OFF".
 
 
-3. Initialisation WiFi
+#3. Initialisation WiFi
 Code correspondant :
 void setup_wifi() {
   WiFi.begin(ssid, password);
@@ -46,7 +46,7 @@ Tente de se connecter au réseau WiFi.
 Vérifie la connexion et affiche l’adresse IP.
 
 
-4. Initialisation des capteurs
+"4. Initialisation des capteurs
 Code correspondant :
 // MPU6050
 Wire.beginTransmission(MPU_addr);
@@ -70,7 +70,7 @@ MAX30101 / Oxymètre : initialise les LEDs et le mode Red+IR.
 GSR : teste la lecture analogique du capteur de stress.
 
 
-5. Lecture et traitement du MPU6050
+#5. Lecture et traitement du MPU6050
 Code correspondant :
 Wire.requestFrom(MPU_addr, 14, true);
 AcX = Wire.read() << 8 | Wire.read();
@@ -86,7 +86,7 @@ Lit les valeurs accélération et gyroscope via I2C.
 Calcule pitch et roll pour déterminer la position et détecter une chute.
 
 
-6. Lecture et traitement du GSR
+#6. Lecture et traitement du GSR
 Code correspondant :
 long gsrSum = 0;
 for(int i = 0; i < 10; i++) { gsrValue = analogRead(GSR_PIN); gsrSum += gsrValue; delay(5); }
@@ -98,7 +98,7 @@ Moyenne de 10 mesures pour réduire le bruit.
 Détermine le niveau de stress (CALME, NORMAL, STRESS_ELEVE).
 
 
-7. Lecture et traitement de l’oxymètre (MAX30101)
+#7. Lecture et traitement de l’oxymètre (MAX30101)
 Code correspondant :
 irValue = particleSensor.getIR();
 redValue = particleSensor.getRed();
@@ -110,7 +110,7 @@ Lit les valeurs IR et rouge.
 Détecte la présence du doigt et calcule les battements par minute (BPM).
 
 
-8. Lecture ECG et électrodes
+#8. Lecture ECG et électrodes
 Code correspondant :
 if ((digitalRead(LO_PLUS) == 1) || (digitalRead(LO_MINUS) == 1)) electrodesConnected = false;
 else ecgValue = analogRead(ECG_OUTPUT);
@@ -121,7 +121,7 @@ Vérifie que les électrodes sont connectées.
 Lit la valeur ECG analogique.
 
 
-9. Publication des données MQTT
+#9. Publication des données MQTT
 Code correspondant :
 StaticJsonDocument<600> doc;
 doc["timestamp"] = millis();
@@ -135,7 +135,7 @@ Regroupe toutes les mesures et alertes dans un JSON.
 Publie les données sur le topic MQTT pour le dashboard Node-RED.
 
 
-10. Boucle principale (loop)
+#10. Boucle principale (loop)
 Vérifie WiFi et MQTT.
 
 
