@@ -1,10 +1,10 @@
 ### 📚 Sommaire
 
-1. Introduction
-2. [📋 Introduction](Introduction)
-3. [🔍 Analyse des besoins](Analyse-des-besoins)
-4. [⚙️ Architecture technique](Architecture-technique)
-5. [💻 Développement](Developpement)
-6. [🧪 Tests et validation](Tests-et-validation)
-7. [📊 Résultats](Resultats)
-8. [✅ Conclusion](Conclusion)
+1. [Introduction](Introduction)
+2. [Un aperçu !](Un aperçu !)
+3. [Les prérequis](es prérequis)
+4. [Parts required](Parts required)
+5. [Les branchements](Les branchements)
+6. [Schéma Node-RED](Schéma Node-RED)
+7. [Explication du code](Explication du code)
+8. [Éléments complémentaires](Éléments complémentaires)
