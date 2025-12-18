@@ -38,7 +38,7 @@ Avant toute manipulation :
 - Lire la documentation des capteurs  
 - Réaliser **un schéma de câblage** avant toute manipulation  
 
-📷 **[photo composants + breadboard]**
+
 
 ---
 
@@ -50,7 +50,7 @@ Avant toute manipulation :
 - Câbler les signaux en dernier
 - Photographier le montage
 
-📷 **[photo du câblage à blanc]**
+
 
 ---
 
@@ -59,7 +59,7 @@ Avant toute manipulation :
 - Obtenir validation
 - Noter les corrections éventuelles
 
-📷 **[photo contrôle / validation]**
+
 
 ---
 
@@ -69,7 +69,7 @@ Avant toute manipulation :
 - Ajouter les capteurs **un par un**
 - Tester entre chaque ajout
 
-📷 **[photo tests de fonctionnement]**
+
 
 ---
 
