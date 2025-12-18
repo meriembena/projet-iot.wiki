@@ -1,5 +1,3 @@
-<img width="500" height="500" alt="diagrammeDescriptif" src="https://github.com/meriembena/projet-iot/blob/main/images/node-red.png">
-
 Le schéma **Node-RED** présenté montre l’ensemble du traitement des données provenant des différents capteurs connectés à l’**Arduino**.  
 
 Le **nœud central "Process All"** reçoit toutes les données brutes et les distribue vers plusieurs nœuds spécifiques pour le traitement et l’affichage :  
@@ -14,3 +12,5 @@ L’utilisation d’un seul nœud pour centraliser le traitement permet de **sim
 Cependant, pour une meilleure **modularité et flexibilité**, il serait également possible d’utiliser plusieurs nœuds de fonction distincts pour chaque capteur et type de données, en utilisant le format **JSON** pour transmettre facilement les informations structurées entre les nœuds.  
 
 Cette approche rend le flux plus clair et facilite l’**extension** ou la **modification** des traitements ultérieurs.
+
+<img width="500" height="500" alt="diagrammeDescriptif" src="https://github.com/meriembena/projet-iot/blob/main/images/node-red.png">
