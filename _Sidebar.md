@@ -1,5 +1,3 @@
-Welcome to the projet-iot wiki!
-
 # Sommaire
 
 1. [Introduction](Introduction)
