@@ -1,4 +1,5 @@
-<img width="500" height="500" alt="diagrammeDescriptif" src="https://github.com/meriembena/projet-iot/blob/main/images/image-glob.png/">
+<img width="500" height="500" alt="diagrammeDescriptif" src="https://github.com/meriembena/projet-iot/blob/main/images/node-red.png">
+
 Le schéma **Node-RED** présenté montre l’ensemble du traitement des données provenant des différents capteurs connectés à l’**Arduino**.  
 
 Le **nœud central "Process All"** reçoit toutes les données brutes et les distribue vers plusieurs nœuds spécifiques pour le traitement et l’affichage :  
