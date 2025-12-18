@@ -1,6 +1,6 @@
 # 🔌 Branchement des composants
 
-Cette section présente la méthode de câblage du système, les précautions essentielles à respecter ainsi qu’un tableau de correspondance des pins (à venir) et des photos du montage.
+Cette section présente la méthode de câblage du système, les précautions essentielles à respecter ainsi qu’un tableau de correspondance des pins et des photos du montage.
 
 ---
 
@@ -18,7 +18,7 @@ Avant toute manipulation :
 
 ## 🔷 Points d’attention par composant
 
-### 🖥️ Arduino Uno R4 WiFi
+### Arduino Uno R4 WiFi
 
 | Risque identifié | Conséquence | Prévention |
 |------------------|-------------|------------|
@@ -29,7 +29,7 @@ Avant toute manipulation :
 
 ---
 
-## 🏗️ Procédure de montage sécurisée
+## Procédure de montage sécurisée
 
 ### 1️⃣ Préparation
 - Vérifier l’état des composants  
@@ -50,16 +50,12 @@ Avant toute manipulation :
 - Câbler les signaux en dernier
 - Photographier le montage
 
-
-
 ---
 
 ### 3️⃣ Validation enseignant
 - Présenter le schéma + montage
 - Obtenir validation
 - Noter les corrections éventuelles
-
-
 
 ---
 
@@ -68,21 +64,6 @@ Avant toute manipulation :
 - Vérifier la LED Power
 - Ajouter les capteurs **un par un**
 - Tester entre chaque ajout
-
-
-
----
-
-## 📋 Tableau des pins Arduino → capteurs
-*(à compléter — exemple placeholder)*
-
-| Capteur | VCC | GND | Signal | Type |
-|---------|-----|-----|--------|------|
-| AD8232 ECG | 3.3V | GND | A0 | Analog |
-| MAX30101 | 3.3V | GND | SDA / SCL | I2C |
-| MPU6050 | 3.3V | GND | SDA / SCL | I2C |
-| GSR Sensor | 5V | GND | A1 | Analog |
-| Buzzer actif | 5V | GND | D6 | Digital |
 
 ---
 
