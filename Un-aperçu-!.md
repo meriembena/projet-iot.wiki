@@ -63,3 +63,4 @@ Ce projet repose sur une architecture modulaire permettant de mesurer en continu
 | Câbles Dupont M-F      | Connexions capteurs |
 
 ---
+<img width="1000" height="300" alt="composants" src="https://github.com/user-attachments/assets/c0acec73-d80a-449b-9480-d18b5f7dcb88" />
