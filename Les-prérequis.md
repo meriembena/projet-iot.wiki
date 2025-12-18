@@ -19,7 +19,7 @@ Cette page centralise les ressources nécessaires pour préparer votre environne
 - **Présentation et concepts de Node-RED**  
   👉 https://nicolassinger.gitlab.io/revealjs/talks/IoT/nodered/
 
-### ⬇️ Installer Node-RED sur votre machine
+### Installer Node-RED sur votre machine
 - **Guide officiel d’installation (Windows)**  
   👉 https://nodered.org/docs/getting-started/windows
 
@@ -45,26 +45,26 @@ Cette page centralise les ressources nécessaires pour préparer votre environne
 - Câbles Dupont **M-F**
 ---
 
-## 3️⃣ Capteurs & modules — par ordre pédagogique
+## 3️⃣ Capteurs
 
-### 1️⃣ MPU6050 — Gyroscope & accéléromètre
+### MPU6050 — Gyroscope & accéléromètre
 - Pour apprendre I2C + mesure du mouvement  
-- Documentation à rechercher  
-  *(exemple : Adafruit / Sunfounder)*
+- Documentation 
+  👉 https://cdn.sparkfun.com/datasheets/Components/General%20IC/PS-MPU-6000A.pdf?
 
-### 2️⃣ Capteur de stress — Grove GSR
+### Capteur de stress — Grove GSR
 - Documentation officielle  
   👉 https://wiki.seeedstudio.com/Grove-GSR_Sensor/
 
-### 3️⃣ SparkFun AD8232 — ECG
+### SparkFun AD8232 — ECG
 - Tutoriel complet  
   👉 https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide/all
 
-### 4️⃣ MAX30101 — Oxymètre (à valider)
+### MAX30101 — Oxymètre
 - Guide SparkFun  
   👉 https://learn.sparkfun.com/tutorials/sparkfun-photodetector-max30101-hookup-guide/all
 
-### 5️⃣ Buzzer actif GT5220 — Alerte sonore (à valider)
+### Buzzer actif GT5220 — Alerte sonore
 - Fiche technique  
   👉 https://www.gotronic.fr/pj-1780.pdf
 
