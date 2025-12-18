@@ -34,7 +34,7 @@ Active ou désactive le buzzer selon la commande "ON" ou "OFF".
 
 
 ## 3. Initialisation WiFi
-Code correspondant :
+### Code correspondant :
 void setup_wifi() {
   WiFi.begin(ssid, password);
   while (WiFi.status() != WL_CONNECTED && attempts < 20) { delay(500); ... }
