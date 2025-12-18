@@ -1,5 +1,6 @@
 ## 1. Configuration WiFi et MQTT
 ### Code correspondant :
+```cpp
 const char* ssid = "Redmi";
 const char* password = "Mmmm123@";
 const char* mqtt_server = "broker.hivemq.com";
@@ -19,6 +20,7 @@ Initialise les clients WiFi et MQTT pour la communication.
 
 ## 2. Callback MQTT – Contrôle du buzzer
 ### Code correspondant :
+```cpp
 void callback(char* topic, byte* payload, unsigned int length) {
   ...
   if (String(topic) == topic_buzzer) {
