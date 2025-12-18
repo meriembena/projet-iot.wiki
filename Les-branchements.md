@@ -32,8 +32,7 @@ Avant toute manipulation :
 
 ### 1️⃣ Préparation
 - Vérifier l’état des composants  
-- Installer la breadboard  
-- Sortir le multimètre  
+- Installer la breadboard    
 - Lire la documentation des capteurs  
 - Réaliser **un schéma de câblage** avant toute manipulation  
 
@@ -45,7 +44,7 @@ Avant toute manipulation :
 - Placer l’Arduino (débranchée)
 - Connecter les **GND d’abord**
 - Puis les **VCC**
-- Vérifier l’absence de court-circuit avec le multimètre
+- Vérifier l’absence de court-circuit 
 - Câbler les signaux en dernier
 - Photographier le montage
 
@@ -54,7 +53,6 @@ Avant toute manipulation :
 ### 3️⃣ Validation enseignant
 - Présenter le schéma + montage
 - Obtenir validation
-- Noter les corrections éventuelles
 
 ---
 
