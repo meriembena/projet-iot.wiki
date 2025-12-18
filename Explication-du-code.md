@@ -47,7 +47,7 @@ Vérifie la connexion et affiche l’adresse IP.
 
 
 ## 4. Initialisation des capteurs
-Code correspondant :
+### Code correspondant :
 // MPU6050
 Wire.beginTransmission(MPU_addr);
 Wire.write(0x6B); Wire.write(0);
@@ -87,7 +87,7 @@ Calcule pitch et roll pour déterminer la position et détecter une chute.
 
 
 ## 6. Lecture et traitement du GSR
-Code correspondant :
+### Code correspondant :
 long gsrSum = 0;
 for(int i = 0; i < 10; i++) { gsrValue = analogRead(GSR_PIN); gsrSum += gsrValue; delay(5); }
 gsrAverage = gsrSum / 10;
