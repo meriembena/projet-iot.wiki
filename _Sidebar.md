@@ -1,1 +1,1 @@
-Initialisation des capteurs
+Explication du code
