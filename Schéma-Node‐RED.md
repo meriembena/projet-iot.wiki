@@ -1,3 +1,4 @@
+<img width="500" height="500" alt="diagrammeDescriptif" src="https://github.com/user-attachments/assets/b1b042ae-4321-42cb-9ddd-4125cb6d532f" />
 Le schéma **Node-RED** présenté montre l’ensemble du traitement des données provenant des différents capteurs connectés à l’**Arduino**.  
 
 Le **nœud central "Process All"** reçoit toutes les données brutes et les distribue vers plusieurs nœuds spécifiques pour le traitement et l’affichage :  
