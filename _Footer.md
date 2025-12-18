@@ -1,3 +1,53 @@
+# Explications sur le code:
+## 1. Configuration WiFi et MQTT
+Code correspondant :
+const char* ssid = "Redmi";
+const char* password = "Mmmm123@";
+const char* mqtt_server = "broker.hivemq.com";
+const int mqtt_port = 1883;
+
+WiFiClient wifiClient;
+PubSubClient client(wifiClient);
+
+Définit le SSID et mot de passe WiFi.
+
+
+Définit le serveur MQTT et le port.
+
+
+Initialise les clients WiFi et MQTT pour la communication.
+
+
+## 2. Callback MQTT – Contrôle du buzzer
+Code correspondant :
+void callback(char* topic, byte* payload, unsigned int length) {
+  ...
+  if (String(topic) == topic_buzzer) {
+    if (msg == "ON") tone(BUZZER_PIN, BUZZER_FREQ);
+    else if (msg == "OFF") noTone(BUZZER_PIN);
+  }
+}
+
+Permet de recevoir les messages MQTT depuis Node-RED.
+
+
+Active ou désactive le buzzer selon la commande "ON" ou "OFF".
+
+
+## 3. Initialisation WiFi
+Code correspondant :
+void setup_wifi() {
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED && attempts < 20) { delay(500); ... }
+}
+
+Tente de se connecter au réseau WiFi.
+
+
+Vérifie la connexion et affiche l’adresse IP.
+
+
+
 ## 4. Initialisation des capteurs
 Code correspondant :
 
