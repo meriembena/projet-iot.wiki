@@ -14,6 +14,10 @@ Pour une intégration complète, le système devra être adapté pour :
 Plusieurs améliorations sont possibles :  
 - Ajouter des **capteurs supplémentaires** (pression sanguine, saturation en oxygène plus précise) pour enrichir l’analyse de la santé.  
 - Exploiter le **gyroscope** déjà utilisé pour détecter les mouvements et travailler sur la **détection des chutes**, particulièrement utile pour les utilisateurs âgés.  
+- Intégrer une carte RFID afin de permettre l’identification de l’utilisateur ou l’authentification du cycliste avant l’utilisation du Home Trainer. Cette fonctionnalité pourrait servir, par exemple :
+     - à associer chaque entraînement à un profil utilisateur spécifique,
+     - à sécuriser l’accès à l’équipement,
+     - à charger automatiquement des paramètres personnalisés (intensité, seuils d’alertes, historique, etc.).
 - Centraliser toutes ces fonctionnalités dans une **application mobile**, permettant de suivre les paramètres, recevoir des alertes et gérer les données depuis un smartphone.  
 
 ## Critique
