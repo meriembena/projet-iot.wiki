@@ -1,5 +1,5 @@
 ## 1. Configuration WiFi et MQTT
-Code correspondant :
+### Code correspondant :
 const char* ssid = "Redmi";
 const char* password = "Mmmm123@";
 const char* mqtt_server = "broker.hivemq.com";
@@ -18,7 +18,7 @@ Initialise les clients WiFi et MQTT pour la communication.
 
 
 ## 2. Callback MQTT – Contrôle du buzzer
-Code correspondant :
+### Code correspondant :
 void callback(char* topic, byte* payload, unsigned int length) {
   ...
   if (String(topic) == topic_buzzer) {
@@ -71,7 +71,7 @@ GSR : teste la lecture analogique du capteur de stress.
 
 
 ## 5. Lecture et traitement du MPU6050
-Code correspondant :
+### Code correspondant :
 Wire.requestFrom(MPU_addr, 14, true);
 AcX = Wire.read() << 8 | Wire.read();
 ...
@@ -99,7 +99,7 @@ Détermine le niveau de stress (CALME, NORMAL, STRESS_ELEVE).
 
 
 ## 7. Lecture et traitement de l’oxymètre (MAX30101)
-Code correspondant :
+### Code correspondant :
 irValue = particleSensor.getIR();
 redValue = particleSensor.getRed();
 if (fingerDetected && checkForBeat(irValue)) { ... }
@@ -111,7 +111,7 @@ Détecte la présence du doigt et calcule les battements par minute (BPM).
 
 
 ## 8. Lecture ECG et électrodes
-Code correspondant :
+### Code correspondant :
 if ((digitalRead(LO_PLUS) == 1) || (digitalRead(LO_MINUS) == 1)) electrodesConnected = false;
 else ecgValue = analogRead(ECG_OUTPUT);
 
@@ -122,7 +122,7 @@ Lit la valeur ECG analogique.
 
 
 ## 9. Publication des données MQTT
-Code correspondant :
+### Code correspondant :
 StaticJsonDocument<600> doc;
 doc["timestamp"] = millis();
 doc["deviceId"] = "uno-r4-health-001";
