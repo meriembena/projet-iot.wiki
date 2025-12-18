@@ -87,7 +87,7 @@ Avant toute manipulation :
 ---
 
 ## 🧾 Schéma explicatif de branchement
-!("C:\Users\anton\Downloads\circuit.png")
+📷 **[schéma global du câblage]**
 
 > Ce schéma permettra d’identifier rapidement les connexions entre l’Arduino et les capteurs.
 
