@@ -8,7 +8,7 @@ const int mqtt_port = 1883;
 
 WiFiClient wifiClient;
 PubSubClient client(wifiClient);
-
+```
 Définit le SSID et mot de passe WiFi.
 
 
